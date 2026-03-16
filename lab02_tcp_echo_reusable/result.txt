@@ -1,0 +1,17 @@
+server is listening
+new client accepted ('127.0.0.1', 33276)
+received ww
+received qq
+received ww armenia
+received exit
+client left, waiting for next
+
+
+message (exit to quit): ww
+echo ww
+message (exit to quit): qq
+echo qq
+message (exit to quit): ww armenia
+echo ww armenia
+message (exit to quit): exit
+
